@@ -160,3 +160,39 @@ footer {
 footer a {
   margin-right: 16px;
 }
+
+.langs {
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.langs a {
+  text-decoration: none;
+}
+
+.langs [aria-current] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.other-langs {
+  margin-top: 32px;
+}
+
+.other-langs h2 {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.other-langs ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.other-langs li {
+  margin: 4px 0;
+}
