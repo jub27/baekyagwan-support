@@ -1,0 +1,24 @@
+name: 문의 및 버그 제보
+description: 백야관: 11:15의 유언 이용 중 생긴 문제나 궁금한 점을 알려 주세요.
+body:
+  - type: markdown
+    attributes:
+      value: 이 게시판의 글은 누구나 볼 수 있습니다. 이메일 주소나 전화번호 같은 개인정보는 적지 말아 주세요.
+  - type: input
+    id: device
+    attributes:
+      label: 기기 모델과 iOS 버전
+      placeholder: 예) iPhone 16, iOS 26.1
+  - type: input
+    id: version
+    attributes:
+      label: 앱 버전
+      description: 설정 > 일반 > iPhone 저장 공간에서 백야관을 누르면 보입니다.
+      placeholder: 예) 1.0
+  - type: textarea
+    id: details
+    attributes:
+      label: 내용
+      description: 문제가 생긴 장과 그때 화면에 있던 대사, 어떤 순서로 하다가 생겼는지 적어 주세요. 스크린샷을 끌어다 놓을 수도 있습니다.
+    validations:
+      required: true
